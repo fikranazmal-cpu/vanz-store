@@ -1,0 +1,36 @@
+VANZ — PANDUAN CEPAT
+====================
+
+1. Install Node.js 20+.
+2. Ekstrak ZIP, buka folder VANZ-Gaming-Marketplace di VS Code.
+3. Buka terminal pada folder tersebut.
+4. Jalankan: npm install
+5. Salin .env.example menjadi .env.local.
+6. Isi DATABASE_URL dari integrasi Neon Postgres di Vercel Marketplace.
+7. Isi NEXT_PUBLIC_ADMIN_WHATSAPP dengan nomor admin, format 62xxxxxxxxxx.
+8. (Tidak perlu SQL manual: tabel dibuat otomatis saat pertama dipakai.)
+9. Jalankan: npm run dev  (restart jika .env.local baru diubah)
+10. Buka: http://localhost:3000
+11. Tes endpoint: http://localhost:3000/health
+12. Tambah akun lewat form; foto bisa diunggah langsung dari galeri.
+
+UNTUK TUGAS DOSEN
+- Push project ke repository GitHub branch main.
+- Import repository ke Vercel dan pastikan Production Deployment aktif.
+- Tambahkan Neon Postgres melalui Vercel Marketplace.
+- Pastikan DATABASE_URL tersedia di Environment Variables Vercel.
+- Buat branch terpisah, push perubahan, dan periksa Preview Deployment.
+- Merge ke main dan periksa Production Deployment.
+- Pastikan form tambah produk menyimpan data dan daftar produk membacanya dari database.
+- Screenshot dashboard deployment, preview, database, environment variables (nilai rahasia disamarkan), halaman katalog, dan /health.
+
+IDENTITAS
+Nama: Fikran Azmal
+NIM: 241011700677
+Mata Kuliah: Cloud Computing
+
+PENTING
+- Jangan upload .env.local atau password database ke GitHub.
+- Kode menggunakan Neon Serverless Driver, bukan package @vercel/postgres yang sudah deprecated.
+- Baca README.md untuk panduan lengkap.
+- ZIP ini belum di-deploy karena koneksi GitHub, Vercel, Neon, dan nomor admin harus menggunakan akun milik mahasiswa.
